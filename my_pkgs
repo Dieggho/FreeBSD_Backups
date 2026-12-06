@@ -1,4 +1,4 @@
-#!/bin/sh \
+#!/bin/sh 
 pkg install \
 7-zip \
 FreeBSD-kernel-generic \
