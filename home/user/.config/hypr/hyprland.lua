@@ -189,7 +189,7 @@ hl.animation({ leaf = "zoomFactor",    enabled = true,  speed = 7,       bezier 
 for i = 1, 7 do
     hl.workspace_rule({
         workspace = tostring(i),
-        persistent = false,
+        persistent = false, --true,
     })
 end
 -- See https://wiki.hypr.land/Configuring/Layouts/Dwindle-Layout/ for more
