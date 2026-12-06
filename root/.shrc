@@ -1,1 +1,86 @@
+HISTFILE=
+HISTSIZE=9999
 
+# =====================================================
+# ALIASES 
+# =====================================================
+
+alias BSD='clear; fastfetch; gpart show nda0;'
+alias Exit='clear ; exit'
+alias exrc='vi ~/.shrc'
+alias clvitmp='rm -fv /tmp/vi*'
+alias du-='du -hs ~ ; du -hs /usr/local'
+alias exrc='vi ~/.exrc'
+alias la='ls -la'
+alias lsblk='gpart show'
+alias lsvm='ls /dev/vmm/'
+alias lswifi='pciconf -lv | grep -B2 -A1 -i Wireless'
+alias myip='curl ident.me; echo'
+alias pkg-resync='pkg-static upgrade -f'
+alias pkgadd='pkg install '
+alias pkgls='pkg prime-list'
+alias pkgs='pkg search '
+alias scanwifi='wpa_cli scan; sleep 1; wpa_cli scan_results'
+alias shrc='vi ~/.shrc'
+alias su-='su -'
+alias viboot='vi /boot/loader.conf'
+alias vibsd='vi /etc/rc.conf ; vi /etc/sysctl.conf ; vi /boot/loader.conf'
+alias vihypr='vi /home/void/.config/hypr/hyprland.lua'
+alias virc='vi /etc/rc.conf'
+alias visysctl='vi /etc/sysctl.conf'
+alias viwifi='vi /usr/local/etc/wifibox/wpa_supplicant/wpa_supplicant.conf'
+alias wifidown='service netif stop wifibox0'
+alias wifireload='service netif restart wifibox0'
+alias wifiup='service netif start wifibox0'
+
+# =====================================================
+# FUNCTIONS
+# =====================================================
+
+evalarg() {
+    if [ "$#" -eq 0 ]; then
+        echo "Erro: nenhum argumento informado." >&2
+        return 1
+    fi
+}
+
+bectlup() {
+   BE_NAME=$1
+   evalarg "$@" || return 1
+   bectl destroy $BE_NAME
+   bectl create $BE_NAME
+   echo "$BE_NAME up to date"
+}
+
+vmkill() {
+   evalarg "$@" || return 1
+   bhyvectl --destroy --vm=$1
+}
+
+pkgq() {
+    echo "packages installed: [ $(pkg query '%n' | wc -l | tr -d ' ') ]"
+}
+
+pkgup() {
+    pkg upgrade
+    #uname -r
+    #echo
+    #bectl list
+    pkgq
+}
+
+pkgrm() {
+   evalarg "$@" || return 1
+    pkg remove $@
+    pkg autoremove
+    pkg clean -a
+    pkgq
+}
+
+pkgclr() {
+    pkg autoremove
+    pkg clean -a
+    pkgq
+}
+
+PS1="\[\e[1;31m\]#\[\e[0m\] "
