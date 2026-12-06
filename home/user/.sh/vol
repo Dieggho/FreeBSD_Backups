@@ -1,4 +1,4 @@
-#!/usr/bin/env dash
+#!/bin/sh
 
 VOL=$(mixer vol | awk -F '[=:]' '/vol.volume/ {printf "%.0f", $2 * 100}')
 

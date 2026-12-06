@@ -1,2 +1,2 @@
-#!/usr/bin/env dash
+#!/bin/sh
 dbus-launch waybar -c /home/void/.config/hypr/waybar/waybar.conf -s /home/void/.config/hypr/waybar/dark.css &

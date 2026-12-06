@@ -1,4 +1,4 @@
-#!/usr/bin/env dash
+#!/bin/sh
 
 pkill fuzzel 2>/dev/null
 
@@ -10,10 +10,10 @@ selected=$(printf '%s\n' "$entries" | fuzzel --lines 3 --dmenu --width 15 --anch
 
 case "$selected" in
   off)
-   doas service netif stop wifibox0
+   mdo service netif stop wifibox0
     ;;
   on)
-   doas service netif start wifibox0
+   mdo service netif start wifibox0
     ;;
   wifi-scan)
    foot -e wifiscan

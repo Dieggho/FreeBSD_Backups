@@ -1,4 +1,4 @@
-#!/usr/bin/env dash
+#!/bin/sh
 
 pkill fuzzel 2>/dev/null
 maximize

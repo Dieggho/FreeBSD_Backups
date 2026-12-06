@@ -1,0 +1,9 @@
+#!/bin/sh
+killall waybar
+cp /home/void/.config/foot/light.ini /home/void/.config/foot/foot.ini
+cp /home/void/.config/fuzzel/light.ini /home/void/.config/fuzzel/fuzzel.ini
+cp /home/void/.config/hypr/light.lua /home/void/.config/hypr/hyprland.lua
+cp /home/void/.config/waybar/light.css /home/void/.config/waybar/style.css
+sed -i '' 's/gtk-application-prefer-dark-theme=1/gtk-application-prefer-dark-theme=0/' /home/void/.config/gtk-3.0/settings.ini
+waypaper --wallpaper '/home/void/Pictures/IT/Universidade da Califórnia em Berkeley (dia).png'
+waybar &

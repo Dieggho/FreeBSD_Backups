@@ -1,2 +1,2 @@
-#!/usr/bin/env dash
+#!/bin/sh
 wf-recorder -a --file "/home/void/Videos/Desktop Recording/$(date).mp4"

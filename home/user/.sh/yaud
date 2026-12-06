@@ -1,2 +1,2 @@
-#!/usr/bin/env dash
+#!/bin/sh
 yt-dlp -x --audio-format mp3 "$@"

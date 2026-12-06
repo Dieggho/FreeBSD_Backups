@@ -1,2 +1,2 @@
-#!/usr/bin/env dash
+#!/bin/sh
 imv-wayland -c toggle_playing -l -r "$@"

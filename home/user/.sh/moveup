@@ -1,2 +1,2 @@
-#!/usr/bin/env dash
+#!/bin/sh
 hyprctl dispatch 'hl.dsp.window.move({ direction = "up" })'

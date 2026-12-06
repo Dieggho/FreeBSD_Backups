@@ -1,2 +1,2 @@
-#!/usr/bin/env dash
+#!/bin/sh
 wlrctl toplevel list

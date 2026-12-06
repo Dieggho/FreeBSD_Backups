@@ -1,4 +1,4 @@
-#!/usr/bin/env dash
+#!/bin/sh
 dbus-launch waybar -c /home/void/.config/niri/config.jsonc -s /home/void/.config/niri/style.css &
 waypaper --restore &
 rm /home/void/*.core &

@@ -1,4 +1,4 @@
-#!/usr/bin/env dash
+#!/bin/sh
 # killall -u void
 killall xdg-desktop-portal 
 killall at-spi2-registryd 

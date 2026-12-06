@@ -1,4 +1,4 @@
-#!/usr/bin/env dash
+#!/bin/sh
 dbus-launch waybar -c /home/void/.config/labwc/config.jsonc -s /home/void/.config/labwc/style.css &
 waypaper --restore &
 

@@ -1,7 +1,8 @@
-#!/usr/bin/env dash
+#!/bin/sh
 cage \
   -s -d -- \
   wlvncc \
+    -q 9 \
     --hide-cursor \
     --encodings=open-h264 \
     127.0.0.1 5900

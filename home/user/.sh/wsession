@@ -1,4 +1,4 @@
-#!/usr/bin/env dash
+#!/bin/sh
 
 pkill fuzzel 2>/dev/null
 
@@ -14,12 +14,12 @@ case "$selected" in
     Kill; wlrctl window close ; sleep 1; wayland-logout 
     ;;
   suspend)
-    doas zzz 
+    mdo zzz 
     ;;
   reboot)
-    doas reboot 
+    mdo reboot 
     ;;
    shutdown)
-    doas poweroff 
+    mdo poweroff 
     ;;
 esac

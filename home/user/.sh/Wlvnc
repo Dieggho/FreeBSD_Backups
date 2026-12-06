@@ -1,4 +1,4 @@
-#!/usr/bin/env dash
+#!/bin/sh
   wlvncc \
     --hide-cursor \
     --encodings=open-h264 \

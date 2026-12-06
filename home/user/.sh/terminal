@@ -1,7 +1,7 @@
-#!/usr/bin/env dash
+#!/bin/sh
 vte-2.91 \
     --no-scrollbar \
-    --name=terminal \
+    --name=SmartTerm \
     --no-use-theme-colors \
     --foreground-color='#c9bba2' \
     --background-color='#181A20' \

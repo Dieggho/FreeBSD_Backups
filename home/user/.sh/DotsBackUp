@@ -1,2 +1,2 @@
-#!/usr/bin/env dash
-doas rsync --update -av /home/void/.[^.]* "$@" 
+#!/bin/sh
+mdo rsync --update -av /home/void/.[^.]* "$@" 

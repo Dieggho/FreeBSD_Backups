@@ -1,7 +1,7 @@
-#!/usr/bin/env dash
+#!/bin/sh
 
 if ifconfig wifibox0 | grep -q "inet "; then
-    echo "   on"
+    echo "  on"
 else
-    echo "󰖪i   off"
+    echo "󰖪i off"
 fi

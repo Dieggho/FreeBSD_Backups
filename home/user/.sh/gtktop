@@ -1,4 +1,4 @@
-#!/usr/bin/env dash
+#!/bin/sh
 vte-2.91 \
     --no-scrollbar \
     --name=SmartTerm \

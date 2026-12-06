@@ -1,5 +1,5 @@
 #!/bin/sh
-doas bhyve \
+mdo bhyve \
   -c sockets=1,cores=4,threads=1 \
   -m 4G \
   -A -H -P -w -S \
@@ -14,5 +14,5 @@ doas bhyve \
   -l bootrom,/usr/local/share/edk2-bhyve/BHYVE_UEFI_CODE.fd \
   -l com1,stdio \
   $2
-  doas bhyvectl --vm=$2 --destroy
+  mdo bhyvectl --vm=$2 --destroy
 clear
