@@ -77,17 +77,16 @@
      },
 
     "clock": {
-        // "timezone": "America/Sao_Paulo",
-        // "tooltip-format": "<big>[{:%Y %B}]</big>\n<tt><small>{calendar}</small></tt>",
-        "format": "  {:%A %d %B %Y      %T}",
-	"interval": 1,
-	"on-click": "gsimplecal",
+    "tooltip": false,
+    "format": "  {:%A %d %B %Y      %T}",
+    "interval": 1,
+  	"on-click": "gsimplecal",
     },
 
     "cpu": {
-        "format": "  {usage}%",
-        "on-click": "gtktop",
-	"interval": 1,
+    "format": "  {usage}%",
+    "on-click": "gtktop",
+	  "interval": 1,
     },
 
     "memory": {
