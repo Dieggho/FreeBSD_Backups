@@ -1,8 +1,8 @@
-#!/usr/bin/env dash
+#!/bin/sh
 
 on() {
 cat << EOF > /home/void/.sh/grabstatus
-#!/usr/bin/env dash
+#!/bin/sh
 echo 
 EOF
 hyprctl keyword bindm ,mouse:272,movewindow
@@ -10,7 +10,7 @@ hyprctl keyword bindm ,mouse:272,movewindow
 
 off() {
 cat << EOF > /home/void/.sh/grabstatus
-#!/usr/bin/env dash
+#!/bin/sh
 echo 
 EOF
 hyprctl keyword unbind ,mouse:272,movewindow
