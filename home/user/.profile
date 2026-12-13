@@ -47,3 +47,7 @@ export XKB_DEFAULT_MODEL=thinkpad
 #export XDG_SESSION_TYPE=wayland
 
 #export GDK_BACKEND=wayland
+
+#if [ -z "$WAYLAND_DISPLAY" ] && [ "$(tty)" = "/dev/ttyv0" ]; then
+#    (trap '' HUP INT TERM; -hypr)
+#fi
