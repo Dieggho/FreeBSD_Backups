@@ -1,9 +1,22 @@
 #!/bin/sh
 killall waybar
-cp /home/void/.config/foot/light.ini /home/void/.config/foot/foot.ini
+#cp /home/void/.config/foot/light.ini /home/void/.config/foot/foot.ini
 cp /home/void/.config/fuzzel/light.ini /home/void/.config/fuzzel/fuzzel.ini
 cp /home/void/.config/hypr/light.lua /home/void/.config/hypr/hyprland.lua
 cp /home/void/.config/waybar/light.css /home/void/.config/waybar/style.css
+cp /home/void/.config/lite-xl/light.lua /home/void/.config/lite-xl/init.lua
+sed -i '' 's|~/Pictures/Wallpaper|~/Pictures/Day Version Wallpaper|' /home/void/.config/waypaper/config.ini
+gsettings set org.gnome.desktop.interface icon-theme Papirus-Light
+gsettings set org.gnome.desktop.interface gtk-theme Skeuos-Red-Light
+gsettings set org.gnome.desktop.interface color-scheme 'prefer-light'
+sed -i '' 's/Skeuos-Red-Dark/Skeuos-Red-Light/' /home/void/.gtkrc-2.0
+sed -i '' 's/Papirus-Dark/Papirus-Light/' /home/void/.gtkrc-2.0
+sed -i '' 's/Skeuos-Red-Dark/Skeuos-Red-Light/' /home/void/.config/gtk-3.0/settings.ini 
+sed -i '' 's/Papirus-Dark/Papirus-Light/' /home/void/.config/gtk-3.0/settings.ini
+sed -i '' 's/Skeuos-Red-Dark/Skeuos-Red-Light/' /home/void/.config/gtk-4.0/settings.ini
+sed -i '' 's/Papirus-Dark/Papirus-Light/' /home/void/.config/gtk-4.0/settings.ini
+sed -i '' 's/Skeuos-Red-Dark/Skeuos-Red-Light/' /home/void/.config/xsettingsd/xsettingsd.conf 
+sed -i '' 's/Papirus-Dark/Papirus-Light/' /home/void/.config/xsettingsd/xsettingsd.conf 
 sed -i '' 's/gtk-application-prefer-dark-theme=1/gtk-application-prefer-dark-theme=0/' /home/void/.config/gtk-3.0/settings.ini
-waypaper --wallpaper '/home/void/Pictures/IT/Universidade da Califórnia em Berkeley (dia).png'
+waypaper --wallpaper '/home/void/Pictures/Day Version Wallpaper/Ilustração em Quadrinhos do Campus de Berkeley.png'
 waybar &
