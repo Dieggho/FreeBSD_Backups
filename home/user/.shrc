@@ -82,7 +82,7 @@ pkgclr() {
     pkgq
 }
 
-vfatch() {
+vfetch() {
 	yt-dlp "$@" -t mp4
 }
 
