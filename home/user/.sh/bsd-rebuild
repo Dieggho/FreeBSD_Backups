@@ -8,7 +8,7 @@
 # Variáveis opcionais:
 #   MOUNTPOINT=/mnt
 #   BASE_PACKAGES="FreeBSD-kernel-generic FreeBSD-set-base"
-#   EXTRA_PACKAGES="bhyve-firmware wifibox dnsmasq mdo fastfetch"
+#   EXTRA_PACKAGES="bhyve-firmware wifibox dnsmasq fastfetch"
 #   PKGBASE_KEYDIR=/usr/share/keys/pkgbase-15/trusted
 #
 set -eu
@@ -26,7 +26,7 @@ MOUNTPOINT=${MOUNTPOINT:-/mnt}
 PKGBASE_KEYDIR=${PKGBASE_KEYDIR:-/usr/share/keys/pkgbase-15/trusted}
 
 BASE_PACKAGES=${BASE_PACKAGES:-"FreeBSD-kernel-generic FreeBSD-set-base"}
-EXTRA_PACKAGES=${EXTRA_PACKAGES:-"bhyve-firmware wifibox dnsmasq mdo fastfetch"}
+EXTRA_PACKAGES=${EXTRA_PACKAGES:-"bhyve-firmware wifibox dnsmasq fastfetch"}
 
 ROOT=$MOUNTPOINT
 MOUNTED=0
@@ -90,9 +90,6 @@ echo "Preparando chaves de assinatura..."
 copy_tree /usr/share/keys/pkg/trusted "$ROOT/usr/share/keys/pkg/trusted"
 copy_tree "$PKGBASE_KEYDIR" "$ROOT/usr/share/keys/pkgbase-15/trusted"
 
-# A configuração do repositório precisa existir antes de chamar pkg.
-# copy_file /etc/pkg/FreeBSD.conf "$ROOT/etc/pkg/FreeBSD.conf"
-
 echo "Instalando pacotes-base..."
 # A expansão intencional permite definir listas de pacotes por variável.
 # BASE_PACKAGES e EXTRA_PACKAGES devem conter nomes de pacotes separados por espaço.
@@ -103,6 +100,7 @@ pkg -r "$ROOT" install $BASE_PACKAGES
 echo "Aplicando configurações do sistema..."
 copy_file /etc/fstab "$ROOT/etc/fstab"
 copy_file /etc/rc.conf "$ROOT/etc/rc.conf"
+copy_file /etc/pf.conf "$ROOT/etc/pf.conf"
 copy_file /etc/sysctl.conf "$ROOT/etc/sysctl.conf"
 copy_file /etc/resolv.conf "$ROOT/etc/resolv.conf"
 copy_file /boot/loader.conf "$ROOT/boot/loader.conf"
@@ -124,7 +122,6 @@ pkg -r "$ROOT" install $EXTRA_PACKAGES
 # Configurações dos serviços instalados.
 copy_tree /usr/local/etc/wifibox "$ROOT/usr/local/etc/wifibox"
 copy_file /usr/local/etc/dnsmasq.conf "$ROOT/usr/local/etc/dnsmasq.conf"
-copy_file /usr/local/etc/doas.conf "$ROOT/usr/local/etc/doas.conf"
 
 echo "Limpando cache de pacotes do ambiente alternativo..."
 pkg -r "$ROOT" clean -a
