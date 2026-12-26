@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Exec=/home/void/.sh/Dark-Gaps
+Icon=/home/void/.local/share/icons/Papirus/48x48/status/weather-clear-night.svg
+Terminal=false
+Categories=System;TerminalEmulator;
+Keywords=shell;prompt;command;commandline;
+
+Name=Dark-theme Gaps
+GenericName=Dark-Theme Gaps
+Comment=turn theme dark

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Exec=/home/void/.sh/Light-Gaps
+Icon=/home/void/.local/share/icons/Papirus/48x48/status/weather-clear.svg
+Terminal=false
+Categories=System;TerminalEmulator;
+Keywords=shell;prompt;command;commandline;
+
+Name=Light-theme Gaps
+GenericName=Light-Theme Gaps
+Comment=turn theme light
