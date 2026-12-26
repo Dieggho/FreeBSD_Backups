@@ -39,12 +39,12 @@ window#waybar {
     background-color: @colbg;
     /* color: @colfg; */
     /*
-    border-radius: 1px;    
+    border-radius: 20px;    
     */
     border-radius: 20px; 
     transition-property: background-color;
     transition-duration: 0.2s;
-    border: 2px solid #0B0D0F;
+    border: 1px solid #0B0D0F;
     box-shadow: 0 0 0 0.9px @shadowbar inset; /* external glow for consistency */
     /*border: 0.7px solid @colbg5;*/
     /* opacity: 1.0;  */
@@ -210,7 +210,7 @@ window#waybar.empty, window#waybar gtk-layer-shell {
     background-color: @colbg2;
     border-radius: 90px;
     color: @colfg;
-    background-image: url("/home/void/.config/hypr/waybar/shutdown.png");
+    background-image: url("/home/void/.config/waybar/shutdown.png");
     background-position: center;
     background-repeat: no-repeat;
     background-size: 14px; 

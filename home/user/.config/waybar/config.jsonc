@@ -7,7 +7,7 @@
      "margin-right": 6,
      "margin-top": 6,
      "margin-radius": 20,
-     // "layer": "top",
+     //"layer": "top",
     "modules-left": [ "custom/menu", "hyprland/workspaces" ],
     "modules-right": ["cpu", "memory", "battery", "clock", "custom/wifi", "custom/audio", "custom/session","custom/space2"],
     "battery": {
