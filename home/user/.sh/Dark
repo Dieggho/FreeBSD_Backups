@@ -2,8 +2,9 @@
 killall waybar
 #cp /home/void/.config/foot/dark.ini /home/void/.config/foot/foot.ini
 cp /home/void/.config/fuzzel/dark.ini /home/void/.config/fuzzel/fuzzel.ini
-cp /home/void/.config/hypr/dark.lua /home/void/.config/hypr/hyprland.lua
-cp /home/void/.config/waybar/dark.css /home/void/.config/waybar/style.css
+cp /home/void/.config/hypr/theme/dark.lua /home/void/.config/hypr/hyprland.lua
+cp /home/void/.config/waybar/theme/dark.css /home/void/.config/waybar/style.css
+cp /home/void/.config/waybar/theme/config.jsonc /home/void/.config/waybar/config.jsonc
 cp /home/void/.config/lite-xl/dark.lua /home/void/.config/lite-xl/init.lua
 sed -i '' $'15i\\\n(theme-color-scheme dark)' /home/void/.config/GIMP/3.2/gimprc
 sed -i '' 's|~/Pictures/Day Version Wallpaper|~/Pictures/Wallpaper|' /home/void/.config/waypaper/config.ini 

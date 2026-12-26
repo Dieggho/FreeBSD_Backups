@@ -2,8 +2,9 @@
 killall waybar
 #cp /home/void/.config/foot/light.ini /home/void/.config/foot/foot.ini
 cp /home/void/.config/fuzzel/light.ini /home/void/.config/fuzzel/fuzzel.ini
-cp /home/void/.config/hypr/light.lua /home/void/.config/hypr/hyprland.lua
-cp /home/void/.config/waybar/light.css /home/void/.config/waybar/style.css
+cp /home/void/.config/hypr/theme/light.lua /home/void/.config/hypr/hyprland.lua
+cp /home/void/.config/waybar/theme/light.css /home/void/.config/waybar/style.css
+cp /home/void/.config/waybar/theme/config.jsonc /home/void/.config/waybar/config.jsonc
 cp /home/void/.config/lite-xl/light.lua /home/void/.config/lite-xl/init.lua
 sed -i '' $'15i\\\n(theme-color-scheme light)' /home/void/.config/GIMP/3.2/gimprc
 sed -i '' 's|~/Pictures/Wallpaper|~/Pictures/Day Version Wallpaper|' /home/void/.config/waypaper/config.ini
