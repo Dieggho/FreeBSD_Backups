@@ -218,7 +218,11 @@ hl.config({
 ----  MISC  ----
 ----------------
 
-
+hl.config({
+  dwindle = {
+    force_split = 2, -- 0: segue o mouse (padrão), 1: sempre à esquerda/topo, 2: sempre à direita/baixo
+  },
+})
 
 hl.config({
     misc = {
