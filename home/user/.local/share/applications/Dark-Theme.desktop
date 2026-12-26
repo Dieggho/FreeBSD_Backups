@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Exec=/home/void/.sh/Dark
+Icon=/home/void/.local/share/icons/Papirus/48x48/status/weather-clear-night.svg
+Terminal=false
+Categories=System;TerminalEmulator;
+Keywords=shell;prompt;command;commandline;
+
+Name=Dark-theme
+GenericName=Dark-Theme
+Comment=turn theme dark

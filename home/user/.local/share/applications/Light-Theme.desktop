@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Exec=/home/void/.sh/Light
+Icon=/home/void/.local/share/icons/Papirus/48x48/status/weather-clear.svg
+Terminal=false
+Categories=System;TerminalEmulator;
+Keywords=shell;prompt;command;commandline;
+
+Name=Light-theme
+GenericName=Light-Theme
+Comment=turn theme light

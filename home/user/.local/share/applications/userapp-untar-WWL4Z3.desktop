@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=untar
+Exec=untar %f
+Categories=Other;
+NoDisplay=true
+MimeType=application/x-compressed-tar
+Terminal=true
+Icon=application-x-compressed-tar
+X-KeepTerminal=false

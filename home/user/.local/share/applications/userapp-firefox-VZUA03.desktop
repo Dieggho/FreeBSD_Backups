@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=firefox
+Exec=firefox %f
+Icon=firefox
+Categories=Other;
+NoDisplay=true
+MimeType=application/pdf
+Terminal=false
